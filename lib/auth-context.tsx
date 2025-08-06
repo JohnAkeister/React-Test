@@ -20,7 +20,7 @@ export function AuthProvider({children}: {children: React.ReactNode}) {
     const[isloadingUser, setIsLoadingUser] = useState<boolean>(true);
 
     useEffect(() => {
-        getuser();}, []);
+        getuser();}, [ ]);
 
     const getuser = async () => {
         try {
